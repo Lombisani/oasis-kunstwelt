@@ -1,0 +1,50 @@
+{
+  "updated": "2026-12-02",
+  "news": [
+    {
+      "quelle": "Euronews",
+      "datum_text": "vor 2 Wochen",
+      "titel": "Van-Gogh-Gemälde erzielt Rekordpreis von 173 Millionen Euro",
+      "teaser": "Ein Spätwerk von Vincent van Gogh wurde in New York zu einem der höchsten Auktionspreise aller Zeiten versteigert – nach einem geklärten NS-Erbstreit.",
+      "url": "https://de.euronews.com/2026/11/19/van-gogh-gemalde-erzielt-rekordpreis-173-mio-euro-klaren-ns-erbstreit"
+    },
+    {
+      "quelle": "The Art Newspaper",
+      "datum_text": "vor knapp 2 Wochen",
+      "titel": "Starke Herbstauktionen bei Christie's in New York",
+      "teaser": "Werke aus bedeutenden Sammlungen – darunter Basquiat – sorgten bei den New Yorker November-Auktionen für hohe Zuschläge und zeigen einen stabilen Spitzenmarkt.",
+      "url": "https://www.theartnewspaper.com/2026/11/20/christies-new-york-november-auction-21st-century-art-gund-sonnabend-basquiat"
+    },
+    {
+      "quelle": "Monopol",
+      "datum_text": "vor 6 Tagen",
+      "titel": "Debatte über die Arbeitskultur im Galeriebetrieb",
+      "teaser": "Die Monopol-Medienschau bündelt aktuelle Stimmen zur Frage, wie fair und gesund die Arbeitsbedingungen in der Kunstbranche wirklich sind.",
+      "url": "https://www.monopol-magazin.de/medienschau-26112026"
+    },
+    {
+      "quelle": "Art Basel",
+      "datum_text": "diese Woche",
+      "titel": "Art Basel Miami Beach öffnet mit neuem Messelayout",
+      "teaser": "Vom 4. bis 6. Dezember zeigen rund 270 Galerien in Miami Beach zeitgenössische Kunst – mit überarbeitetem Hallenplan und starker internationaler Beteiligung.",
+      "url": "https://www.artbasel.com/miami-beach/highlights"
+    },
+    {
+      "quelle": "The Art Newspaper",
+      "datum_text": "Rückblick",
+      "titel": "Art Basel Paris musste wegen Protesten früher schließen",
+      "teaser": "Die Pariser Ausgabe der Art Basel endete zwei Tage vorzeitig – ein Beispiel dafür, wie gesellschaftliche Debatten zunehmend auch den Kunstbetrieb erreichen.",
+      "url": "https://www.theartnewspaper.com/2026/10/22/art-basel-paris-closes-early-due-to-protests"
+    }
+  ],
+  "fairs": [
+    { "name": "Art Basel Miami Beach", "stadt": "Miami Beach", "land": "USA", "zeitraum": "4.–6. Dez 2026", "status": "" },
+    { "name": "Art Karlsruhe", "stadt": "Karlsruhe", "land": "Deutschland", "zeitraum": "Feb 2027", "status": "" },
+    { "name": "TEFAF Maastricht", "stadt": "Maastricht", "land": "Niederlande", "zeitraum": "Mär 2027", "status": "" },
+    { "name": "Art Cologne", "stadt": "Köln", "land": "Deutschland", "zeitraum": "Apr 2027", "status": "" },
+    { "name": "Frieze New York", "stadt": "New York", "land": "USA", "zeitraum": "Mai 2027", "status": "" },
+    { "name": "Art Basel", "stadt": "Basel", "land": "Schweiz", "zeitraum": "Jun 2027", "status": "" },
+    { "name": "Art Basel Paris", "stadt": "Paris", "land": "Frankreich", "zeitraum": "Okt 2027", "status": "" },
+    { "name": "documenta 16", "stadt": "Kassel", "land": "Deutschland", "zeitraum": "2027", "status": "" }
+  ]
+}
