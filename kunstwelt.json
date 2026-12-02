@@ -2,49 +2,55 @@
   "updated": "2026-12-02",
   "news": [
     {
-      "quelle": "Euronews",
-      "datum_text": "vor 2 Wochen",
-      "titel": "Van-Gogh-Gemälde erzielt Rekordpreis von 173 Millionen Euro",
-      "teaser": "Ein Spätwerk von Vincent van Gogh wurde in New York zu einem der höchsten Auktionspreise aller Zeiten versteigert – nach einem geklärten NS-Erbstreit.",
-      "url": "https://de.euronews.com/2026/11/19/van-gogh-gemalde-erzielt-rekordpreis-173-mio-euro-klaren-ns-erbstreit"
-    },
-    {
-      "quelle": "The Art Newspaper",
-      "datum_text": "vor knapp 2 Wochen",
-      "titel": "Starke Herbstauktionen bei Christie's in New York",
-      "teaser": "Werke aus bedeutenden Sammlungen – darunter Basquiat – sorgten bei den New Yorker November-Auktionen für hohe Zuschläge und zeigen einen stabilen Spitzenmarkt.",
-      "url": "https://www.theartnewspaper.com/2026/11/20/christies-new-york-november-auction-21st-century-art-gund-sonnabend-basquiat"
-    },
-    {
-      "quelle": "Monopol",
-      "datum_text": "vor 6 Tagen",
-      "titel": "Debatte über die Arbeitskultur im Galeriebetrieb",
-      "teaser": "Die Monopol-Medienschau bündelt aktuelle Stimmen zur Frage, wie fair und gesund die Arbeitsbedingungen in der Kunstbranche wirklich sind.",
-      "url": "https://www.monopol-magazin.de/medienschau-26112026"
-    },
-    {
       "quelle": "Art Basel",
       "datum_text": "diese Woche",
-      "titel": "Art Basel Miami Beach öffnet mit neuem Messelayout",
-      "teaser": "Vom 4. bis 6. Dezember zeigen rund 270 Galerien in Miami Beach zeitgenössische Kunst – mit überarbeitetem Hallenplan und starker internationaler Beteiligung.",
-      "url": "https://www.artbasel.com/miami-beach/highlights"
+      "titel": "Art Basel Miami Beach startet mit 272 Galerien",
+      "teaser": "Vom 4. bis 6. Dezember zeigt die Messe im Miami Beach Convention Center zeitgenössische Kunst in einem neu konfigurierten Hallenlayout; die VIP-Tage sind am 2. und 3. Dezember.",
+      "url": "https://www.artbasel.com/stories/art-basel-announces-exhibitors-and-a-reconfigured-showfloor-for-miami-beach-2026"
+    },
+    {
+      "quelle": "visitBerlin",
+      "datum_text": "diese Woche",
+      "titel": "Berlin: „Dezember Collection“ mit kleinen Formaten junger Kunst",
+      "teaser": "Vom 1. bis 24. Dezember zeigt Junge Kunst Berlin Zeichnungen, Editionen, Drucke und kleinere Ölbilder – ein guter Einstieg für Sammler mit kleinem Budget.",
+      "url": "https://www.visitberlin.de/de/node/2296323"
+    },
+    {
+      "quelle": "Ocula",
+      "datum_text": "vor 2 Wochen",
+      "titel": "New Yorker Auktionswoche setzt 2,8 Milliarden Dollar um",
+      "teaser": "Kandinsky, Van Gogh und Yayoi Kusama erzielten Künstlerrekorde – der Spitzenmarkt zeigt sich nach den Herbstauktionen deutlich erholt.",
+      "url": "https://ocula.com/magazine/art-news/new-yorks-28bn-marquee-week-sales-roundup/"
     },
     {
       "quelle": "The Art Newspaper",
-      "datum_text": "Rückblick",
-      "titel": "Art Basel Paris musste wegen Protesten früher schließen",
-      "teaser": "Die Pariser Ausgabe der Art Basel endete zwei Tage vorzeitig – ein Beispiel dafür, wie gesellschaftliche Debatten zunehmend auch den Kunstbetrieb erreichen.",
-      "url": "https://www.theartnewspaper.com/2026/10/22/art-basel-paris-closes-early-due-to-protests"
+      "datum_text": "vor 2 Wochen",
+      "titel": "Van-Gogh-Gemälde erzielt Rekord nach NS-Raubkunst-Vorwürfen",
+      "teaser": "Ein Van Gogh wurde bei Sotheby's für rund 190 Millionen Dollar versteigert, nachdem Ansprüche aus der NS-Zeit geklärt wurden.",
+      "url": "https://www.theartnewspaper.com/2026/11/19/van-gogh-painting-sells-for-record-7778m-after-nazi-loot-claims"
+    },
+    {
+      "quelle": "The Art Newspaper",
+      "datum_text": "vor 2 Wochen",
+      "titel": "Kandinsky-Rekord bei Christie's in New York",
+      "teaser": "„Betonte Ecken“ erzielte inklusive Gebühren 85,8 Millionen Dollar – fast das Doppelte des bisherigen Auktionsrekords des Künstlers.",
+      "url": "https://theartnewspaper.com/2026/11/18/kandinsky-record-and-a-trove-consigned-by-jeff-koons-buoy-christies-solid-20th-century-evening-sale-in-new-york"
+    },
+    {
+      "quelle": "The Art Newspaper",
+      "datum_text": "vor 2 Wochen",
+      "titel": "Yayoi Kusama setzt neuen Auktionsrekord",
+      "teaser": "Ihr Infinity-Net-Gemälde „No. 3P.B.“ von 1960 brachte bei Sotheby's rund 15 Millionen Dollar und übertraf den bisherigen Rekord von 10,5 Millionen deutlich.",
+      "url": "https://theartnewspaper.com/2026/11/16/yayoi-kusama-sets-15m-auction-record-as-sothebys-opens-new-york-mega-sales"
     }
   ],
   "fairs": [
-    { "name": "Art Basel Miami Beach", "stadt": "Miami Beach", "land": "USA", "zeitraum": "4.–6. Dez 2026", "status": "" },
+    { "name": "Art Basel Miami Beach", "stadt": "Miami Beach", "land": "USA", "zeitraum": "4.–6. Dez 2026 (VIP ab 2. Dez)", "status": "läuft gerade" },
     { "name": "Art Karlsruhe", "stadt": "Karlsruhe", "land": "Deutschland", "zeitraum": "Feb 2027", "status": "" },
-    { "name": "TEFAF Maastricht", "stadt": "Maastricht", "land": "Niederlande", "zeitraum": "Mär 2027", "status": "" },
-    { "name": "Art Cologne", "stadt": "Köln", "land": "Deutschland", "zeitraum": "Apr 2027", "status": "" },
-    { "name": "Frieze New York", "stadt": "New York", "land": "USA", "zeitraum": "Mai 2027", "status": "" },
-    { "name": "Art Basel", "stadt": "Basel", "land": "Schweiz", "zeitraum": "Jun 2027", "status": "" },
-    { "name": "Art Basel Paris", "stadt": "Paris", "land": "Frankreich", "zeitraum": "Okt 2027", "status": "" },
-    { "name": "documenta 16", "stadt": "Kassel", "land": "Deutschland", "zeitraum": "2027", "status": "" }
+    { "name": "TEFAF Maastricht", "stadt": "Maastricht", "land": "Niederlande", "zeitraum": "13.–18. Mär 2027", "status": "" },
+    { "name": "Frieze New York", "stadt": "New York", "land": "USA", "zeitraum": "12.–16. Mai 2027", "status": "" },
+    { "name": "documenta 16", "stadt": "Kassel", "land": "Deutschland", "zeitraum": "12. Jun–19. Sep 2027", "status": "" },
+    { "name": "Art Basel", "stadt": "Basel", "land": "Schweiz", "zeitraum": "17.–20. Jun 2027", "status": "" },
+    { "name": "Art Basel Paris", "stadt": "Paris", "land": "Frankreich", "zeitraum": "Okt 2027", "status": "" }
   ]
 }
