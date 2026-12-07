@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "news": [
     {
-      "quelle": "Art Basel",
-      "datum_text": "diese Woche",
-      "titel": "Art Basel Miami Beach startet mit 272 Galerien",
-      "teaser": "Vom 4. bis 6. Dezember zeigt die Messe im Miami Beach Convention Center zeitgenössische Kunst in einem neu konfigurierten Hallenlayout; die VIP-Tage sind am 2. und 3. Dezember.",
-      "url": "https://www.artbasel.com/stories/art-basel-announces-exhibitors-and-a-reconfigured-showfloor-for-miami-beach-2026"
+      "quelle": "The Art Newspaper",
+      "datum_text": "vor 4 Tagen",
+      "titel": "Art Basel Miami Beach: Galerien aus Südflorida verkaufen gut",
+      "teaser": "Eine Rekordzahl von 12 Galerien aus Miami und Palm Beach ist dabei; schon in den VIP-Stunden wurden mehrere siebenstellige Verkäufe gemeldet.",
+      "url": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"
+    },
+    {
+      "quelle": "The National",
+      "datum_text": "vor 3 Tagen",
+      "titel": "Sotheby's eröffnet Ausstellung zur ersten Auktion in Abu Dhabi",
+      "teaser": "Vor der Auktion „Breaking Ground“ am 10. Dezember zeigt Sotheby's Werke von Monet, Warhol und Künstlern der Region im Dialog miteinander.",
+      "url": "https://thenationalnews.com/arts-culture/2026/12/04/inside-sothebys-abu-dhabi-exhibition-where-artworks-are-brought-into-conversation"
     },
     {
       "quelle": "visitBerlin",
@@ -16,41 +23,35 @@
       "url": "https://www.visitberlin.de/de/node/2296323"
     },
     {
-      "quelle": "Ocula",
-      "datum_text": "vor 2 Wochen",
-      "titel": "New Yorker Auktionswoche setzt 2,8 Milliarden Dollar um",
-      "teaser": "Kandinsky, Van Gogh und Yayoi Kusama erzielten Künstlerrekorde – der Spitzenmarkt zeigt sich nach den Herbstauktionen deutlich erholt.",
-      "url": "https://ocula.com/magazine/art-news/new-yorks-28bn-marquee-week-sales-roundup/"
+      "quelle": "The Art Newspaper",
+      "datum_text": "vor 11 Tagen",
+      "titel": "Hoor Al Qasimi kuratiert die Venedig-Biennale 2028",
+      "teaser": "Die Emirati-Kuratorin und Gründerin der Sharjah Art Foundation ist die erste Araberin an der Spitze der wichtigsten Kunstschau der Welt; sie läuft vom 8. April bis 26. November 2028.",
+      "url": "https://theartnewspaper.com/2026/11/26/emirati-curator-hoor-al-qasimi-to-lead-venice-biennale-in-2028"
     },
     {
       "quelle": "The Art Newspaper",
-      "datum_text": "vor 2 Wochen",
+      "datum_text": "vor 2,5 Wochen",
       "titel": "Van-Gogh-Gemälde erzielt Rekord nach NS-Raubkunst-Vorwürfen",
       "teaser": "Ein Van Gogh wurde bei Sotheby's für rund 190 Millionen Dollar versteigert, nachdem Ansprüche aus der NS-Zeit geklärt wurden.",
       "url": "https://www.theartnewspaper.com/2026/11/19/van-gogh-painting-sells-for-record-7778m-after-nazi-loot-claims"
     },
     {
       "quelle": "The Art Newspaper",
-      "datum_text": "vor 2 Wochen",
+      "datum_text": "vor 2,5 Wochen",
       "titel": "Kandinsky-Rekord bei Christie's in New York",
       "teaser": "„Betonte Ecken“ erzielte inklusive Gebühren 85,8 Millionen Dollar – fast das Doppelte des bisherigen Auktionsrekords des Künstlers.",
       "url": "https://theartnewspaper.com/2026/11/18/kandinsky-record-and-a-trove-consigned-by-jeff-koons-buoy-christies-solid-20th-century-evening-sale-in-new-york"
-    },
-    {
-      "quelle": "The Art Newspaper",
-      "datum_text": "vor 2 Wochen",
-      "titel": "Yayoi Kusama setzt neuen Auktionsrekord",
-      "teaser": "Ihr Infinity-Net-Gemälde „No. 3P.B.“ von 1960 brachte bei Sotheby's rund 15 Millionen Dollar und übertraf den bisherigen Rekord von 10,5 Millionen deutlich.",
-      "url": "https://theartnewspaper.com/2026/11/16/yayoi-kusama-sets-15m-auction-record-as-sothebys-opens-new-york-mega-sales"
     }
   ],
   "fairs": [
-    { "name": "Art Basel Miami Beach", "stadt": "Miami Beach", "land": "USA", "zeitraum": "4.–6. Dez 2026 (VIP ab 2. Dez)", "status": "läuft gerade" },
+    { "name": "BRAFA", "stadt": "Brüssel", "land": "Belgien", "zeitraum": "24.–31. Jan 2027", "status": "" },
     { "name": "Art Karlsruhe", "stadt": "Karlsruhe", "land": "Deutschland", "zeitraum": "Feb 2027", "status": "" },
+    { "name": "ARCOmadrid", "stadt": "Madrid", "land": "Spanien", "zeitraum": "3.–7. Mär 2027", "status": "" },
     { "name": "TEFAF Maastricht", "stadt": "Maastricht", "land": "Niederlande", "zeitraum": "13.–18. Mär 2027", "status": "" },
-    { "name": "Frieze New York", "stadt": "New York", "land": "USA", "zeitraum": "12.–16. Mai 2027", "status": "" },
-    { "name": "documenta 16", "stadt": "Kassel", "land": "Deutschland", "zeitraum": "12. Jun–19. Sep 2027", "status": "" },
-    { "name": "Art Basel", "stadt": "Basel", "land": "Schweiz", "zeitraum": "17.–20. Jun 2027", "status": "" },
-    { "name": "Art Basel Paris", "stadt": "Paris", "land": "Frankreich", "zeitraum": "Okt 2027", "status": "" }
+    { "name": "Art Basel Hong Kong", "stadt": "Hongkong", "land": "China", "zeitraum": "25.–27. Mär 2027", "status": "" },
+    { "name": "Art Paris", "stadt": "Paris", "land": "Frankreich", "zeitraum": "1.–4. Apr 2027", "status": "" },
+    { "name": "Discovery Art Fair Cologne", "stadt": "Köln", "land": "Deutschland", "zeitraum": "22.–25. Apr 2027", "status": "" },
+    { "name": "Art Basel", "stadt": "Basel", "land": "Schweiz", "zeitraum": "17.–20. Jun 2027", "status": "" }
   ]
 }
