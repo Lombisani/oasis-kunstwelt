@@ -1,0 +1,233 @@
+{
+  "updated": "2026-12-08",
+  "news": [
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-12-04",
+      "title": "Art Basel Miami Beach referme une année de reprise du marché",
+      "teaser": "La foire clôt une année durant laquelle le marché de l'art a regagné du terrain ; elle mise aussi sur l'art et la technologie avec son initiative numérique Zero 10.",
+      "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market"
+    },
+    {
+      "source": "The National",
+      "date": "2026-12-04",
+      "title": "Sotheby's dévoile l'avant-première de sa première vente à Abou Dhabi",
+      "teaser": "Avant la vente du 10 décembre, Sotheby's expose côte à côte des œuvres de Monet, de Warhol et d'artistes de la région.",
+      "url": "https://thenationalnews.com/arts-culture/2026/12/04/inside-sothebys-abu-dhabi-exhibition-where-artworks-are-brought-into-conversation"
+    },
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-12-03",
+      "title": "Les galeries de Floride du Sud vendent bien à Art Basel Miami Beach",
+      "teaser": "Avec un nombre record de 12 galeries de Miami et de Palm Beach, plusieurs ventes à sept chiffres ont été signalées pendant les heures VIP.",
+      "url": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"
+    },
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-12-02",
+      "title": "Hommage à la sculptrice Ursula von Rydingsvard",
+      "teaser": "L'artiste, connue pour ses sculptures monumentales en cèdre, est décédée à 84 ans ; un hommage revient sur la force brute de ses œuvres.",
+      "url": "https://www.theartnewspaper.com/2026/12/02/remembering-ursula-von-rydingsvard-sculptor-whose-monumental-wooden-works-carried-raw-emotion"
+    },
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-11-26",
+      "title": "Hoor Al Qasimi sera la commissaire de la Biennale de Venise 2028",
+      "teaser": "La commissaire émiratie et fondatrice de la Sharjah Art Foundation devient la première Arabe à diriger la plus grande exposition d'art au monde.",
+      "url": "https://theartnewspaper.com/2026/11/26/emirati-curator-hoor-al-qasimi-to-lead-venice-biennale-in-2028"
+    }
+  ],
+  "fairs": [
+    {
+      "name": "London Art Fair",
+      "city": "Londres",
+      "country": "Royaume-Uni",
+      "country_code": "GB",
+      "dates": "20–24 janvier 2027",
+      "end": "2027-01-24"
+    },
+    {
+      "name": "BRAFA",
+      "city": "Bruxelles",
+      "country": "Belgique",
+      "country_code": "BE",
+      "dates": "24–31 janvier 2027",
+      "end": "2027-01-31"
+    },
+    {
+      "name": "artgenève",
+      "city": "Genève",
+      "country": "Suisse",
+      "country_code": "CH",
+      "dates": "28–31 janvier 2027",
+      "end": "2027-01-31"
+    },
+    {
+      "name": "Arte Fiera",
+      "city": "Bologne",
+      "country": "Italie",
+      "country_code": "IT",
+      "dates": "5–7 février 2027",
+      "end": "2027-02-07"
+    },
+    {
+      "name": "art Karlsruhe",
+      "city": "Karlsruhe",
+      "country": "Allemagne",
+      "country_code": "DE",
+      "dates": "18–21 février 2027",
+      "end": "2027-02-21"
+    },
+    {
+      "name": "Frieze Los Angeles",
+      "city": "Los Angeles",
+      "country": "États-Unis",
+      "country_code": "US",
+      "dates": "25–28 février 2027",
+      "end": "2027-02-28"
+    },
+    {
+      "name": "ARCOmadrid",
+      "city": "Madrid",
+      "country": "Espagne",
+      "country_code": "ES",
+      "dates": "3–7 mars 2027",
+      "end": "2027-03-07"
+    },
+    {
+      "name": "TEFAF Maastricht",
+      "city": "Maastricht",
+      "country": "Pays-Bas",
+      "country_code": "NL",
+      "dates": "13–18 mars 2027",
+      "end": "2027-03-18"
+    },
+    {
+      "name": "Art Basel Hong Kong",
+      "city": "Hong Kong",
+      "country": "Chine",
+      "country_code": "HK",
+      "dates": "25–27 mars 2027",
+      "end": "2027-03-27"
+    },
+    {
+      "name": "Art Paris",
+      "city": "Paris",
+      "country": "France",
+      "country_code": "FR",
+      "dates": "1–4 avril 2027",
+      "end": "2027-04-04"
+    },
+    {
+      "name": "EXPO CHICAGO",
+      "city": "Chicago",
+      "country": "États-Unis",
+      "country_code": "US",
+      "dates": "8–11 avril 2027",
+      "end": "2027-04-11"
+    },
+    {
+      "name": "miart",
+      "city": "Milan",
+      "country": "Italie",
+      "country_code": "IT",
+      "dates": "9–11 avril 2027",
+      "end": "2027-04-11"
+    }
+  ],
+  "calls": [
+    {
+      "name": "Sony World Photography Awards 2027 (Single Image)",
+      "organizer": "World Photography Organisation",
+      "kind": "Concours",
+      "deadline": "2027-01-05",
+      "fee": "Participation gratuite",
+      "prize": "Prix en espèces (premier prix annoncé à 25 000)",
+      "open_to": "Photographes du monde entier ; jusqu'à trois images par candidature (la catégorie Series se termine le 12 janv. 2027).",
+      "url": "https://www.worldphoto.org/blogs/01-06-26/sony-world-photography-awards-2027-have-just-launched",
+      "country": "GB",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "RBA Open Call 2027",
+      "organizer": "Royal Society of British Artists (Mall Galleries, London)",
+      "kind": "Appel à candidatures",
+      "deadline": "2027-01-08",
+      "fee": "Voir le site web",
+      "prize": "£15 000 de prix, dont le Huaicun Zhang Award de £10 000",
+      "open_to": "Artistes du monde entier ; peinture, sculpture, gravure et dessin, dépôt en ligne pour l'exposition annuelle 2027.",
+      "url": "https://www.mallgalleries.org.uk/open-calls/royal-society-british-artists",
+      "country": "GB",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "Ottakringer Kunstpreis 2027",
+      "organizer": "Bezirk Wien-Ottakring (Stadt Wien)",
+      "kind": "Prix",
+      "deadline": "2027-01-11",
+      "fee": "Voir le site web",
+      "prize": "3 prix principaux de 2 500 € chacun et 5 prix d'encouragement de 500 € chacun",
+      "open_to": "Artistes vivant ou travaillant dans le 16e arrondissement de Vienne (Ottakring) ; peinture/dessin/gravure, sculpture, installation, photographie, film et performance ; l'œuvre doit aborder le thème de cette année.",
+      "url": "https://www.wien.gv.at/ottakring/kunstpreis-ausschreibung",
+      "country": "AT",
+      "international": false,
+      "countries": [
+        "AT"
+      ]
+    },
+    {
+      "name": "Gottlieb Foundation Individual Support Grant",
+      "organizer": "Adolph and Esther Gottlieb Foundation",
+      "kind": "Bourse",
+      "deadline": "2027-01-15",
+      "fee": "Voir le site web",
+      "prize": "Bourse de 25 000 $",
+      "open_to": "Peintres, sculpteurs et graveurs individuels confirmés (hors étudiants et organisations) ; les conditions d'éligibilité et les critères de besoin financier sont à vérifier sur le site de la fondation.",
+      "url": "https://www2.fundsforngos.org/individuals/gottlieb-foundation-individual-support-grant-program/",
+      "country": "US",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "RI Painters in Water Colours Open Call 2027",
+      "organizer": "Royal Institute of Painters in Water Colours (Mall Galleries, London)",
+      "kind": "Appel à candidatures",
+      "deadline": "2027-01-22",
+      "fee": "Voir le site web",
+      "prize": "",
+      "open_to": "Artistes travaillant à l'aquarelle ; les œuvres sélectionnées sont exposées aux Mall Galleries à Londres.",
+      "url": "https://www.artrabbit.com/artist-opportunities/2027/january/royal-institute-of-painters-in-water-colours-open-call-2027",
+      "country": "GB",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "Royal Society of Portrait Painters Open Call",
+      "organizer": "Royal Society of Portrait Painters",
+      "kind": "Appel à candidatures",
+      "deadline": "2027-02-02",
+      "fee": "Voir le site web",
+      "prize": "",
+      "open_to": "Peintres portraitistes de 18 ans et plus, au Royaume-Uni et à l'international.",
+      "url": "https://www.artrabbit.com/artist-opportunities/2027/february/the-royal-society-of-portrait-painters-open-call",
+      "country": "GB",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "Jackson's Art Prize 2027",
+      "organizer": "Jackson's Art",
+      "kind": "Prix",
+      "deadline": "2027-02-10",
+      "fee": "£5 en tarif anticipé jusqu'au 10 janv. 2027, puis £6,50",
+      "prize": "Premier prix £6 000",
+      "open_to": "International : artistes amateurs, émergents et confirmés en peinture, dessin, gravure et autres médias 2D.",
+      "url": "https://jacksonsart.com/artprize/",
+      "country": "GB",
+      "international": true,
+      "countries": []
+    }
+  ]
+}
