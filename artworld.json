@@ -11,7 +11,7 @@
     {
       "source": "The National",
       "date": "2026-12-04",
-      "title": "Sotheby's opens preview show for its first Abu Dhabi sale",
+      "title": "Sotheby's previews its first Abu Dhabi sale",
       "teaser": "Ahead of the 10 December auction, Sotheby's displays works by Monet, Warhol and regional artists side by side.",
       "url": "https://thenationalnews.com/arts-culture/2026/12/04/inside-sothebys-abu-dhabi-exhibition-where-artworks-are-brought-into-conversation"
     },
@@ -19,83 +19,91 @@
       "source": "The Art Newspaper",
       "date": "2026-12-03",
       "title": "South Florida galleries sell well at Art Basel Miami Beach",
-      "teaser": "A record number of 12 galleries from Miami and Palm Beach took part, with several seven-figure sales reported during the VIP hours.",
+      "teaser": "A record 12 galleries from Miami and Palm Beach took part, with several seven-figure sales reported during the VIP hours.",
       "url": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"
+    },
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-12-02",
+      "title": "Remembering sculptor Ursula von Rydingsvard",
+      "teaser": "The artist, known for monumental cedar sculptures, died aged 84; a tribute looks back at the raw emotion of her work.",
+      "url": "https://www.theartnewspaper.com/2026/12/02/remembering-ursula-von-rydingsvard-sculptor-whose-monumental-wooden-works-carried-raw-emotion"
     },
     {
       "source": "The Art Newspaper",
       "date": "2026-11-26",
       "title": "Hoor Al Qasimi to curate the 2028 Venice Biennale",
-      "teaser": "The Emirati curator and Sharjah Art Foundation founder becomes the first Arab to lead the world's major art exhibition, running 8 April to 26 November 2028.",
+      "teaser": "The Emirati curator and founder of the Sharjah Art Foundation becomes the first Arab to lead the world's major art exhibition.",
       "url": "https://theartnewspaper.com/2026/11/26/emirati-curator-hoor-al-qasimi-to-lead-venice-biennale-in-2028"
-    },
-    {
-      "source": "The Art Newspaper",
-      "date": "2026-11-19",
-      "title": "Van Gogh painting sets record after Nazi-loot claims settled",
-      "teaser": "A Van Gogh sold at Sotheby's for roughly $190 million once claims dating from the Nazi era were resolved.",
-      "url": "https://www.theartnewspaper.com/2026/11/19/van-gogh-painting-sells-for-record-7778m-after-nazi-loot-claims"
     }
   ],
   "fairs": [
-    {
-      "name": "BRAFA",
-      "city": "Brussels",
-      "country": "Belgium",
-      "dates": "24–31 Jan 2027",
-      "end": "2027-01-31"
-    },
-    {
-      "name": "Art Karlsruhe",
-      "city": "Karlsruhe",
-      "country": "Germany",
-      "dates": "Feb 2027",
-      "end": "2027-02-28"
-    },
-    {
-      "name": "Frieze Los Angeles",
-      "city": "Los Angeles",
-      "country": "USA",
-      "dates": "25–28 Feb 2027",
-      "end": "2027-02-28"
-    },
-    {
-      "name": "ARCOmadrid",
-      "city": "Madrid",
-      "country": "Spain",
-      "dates": "3–7 Mar 2027",
-      "end": "2027-03-07"
-    },
-    {
-      "name": "TEFAF Maastricht",
-      "city": "Maastricht",
-      "country": "Netherlands",
-      "dates": "13–18 Mar 2027",
-      "end": "2027-03-18"
-    },
-    {
-      "name": "Art Basel Hong Kong",
-      "city": "Hong Kong",
-      "country": "China",
-      "dates": "25–27 Mar 2027",
-      "end": "2027-03-27"
-    },
-    {
-      "name": "Art Paris",
-      "city": "Paris",
-      "country": "France",
-      "dates": "1–4 Apr 2027",
-      "end": "2027-04-04"
-    },
-    {
-      "name": "Art Basel",
-      "city": "Basel",
-      "country": "Switzerland",
-      "dates": "17–20 Jun 2027",
-      "end": "2027-06-20"
-    }
+    { "name": "London Art Fair", "city": "London", "country": "United Kingdom", "country_code": "GB", "dates": "20–24 Jan 2027", "end": "2027-01-24" },
+    { "name": "BRAFA", "city": "Brussels", "country": "Belgium", "country_code": "BE", "dates": "24–31 Jan 2027", "end": "2027-01-31" },
+    { "name": "artgenève", "city": "Geneva", "country": "Switzerland", "country_code": "CH", "dates": "28–31 Jan 2027", "end": "2027-01-31" },
+    { "name": "Arte Fiera", "city": "Bologna", "country": "Italy", "country_code": "IT", "dates": "5–7 Feb 2027", "end": "2027-02-07" },
+    { "name": "art Karlsruhe", "city": "Karlsruhe", "country": "Germany", "country_code": "DE", "dates": "18–21 Feb 2027", "end": "2027-02-21" },
+    { "name": "Frieze Los Angeles", "city": "Los Angeles", "country": "USA", "country_code": "US", "dates": "25–28 Feb 2027", "end": "2027-02-28" },
+    { "name": "ARCOmadrid", "city": "Madrid", "country": "Spain", "country_code": "ES", "dates": "3–7 Mar 2027", "end": "2027-03-07" },
+    { "name": "TEFAF Maastricht", "city": "Maastricht", "country": "Netherlands", "country_code": "NL", "dates": "13–18 Mar 2027", "end": "2027-03-18" },
+    { "name": "Art Basel Hong Kong", "city": "Hong Kong", "country": "China", "country_code": "HK", "dates": "25–27 Mar 2027", "end": "2027-03-27" },
+    { "name": "Art Paris", "city": "Paris", "country": "France", "country_code": "FR", "dates": "1–4 Apr 2027", "end": "2027-04-04" },
+    { "name": "EXPO CHICAGO", "city": "Chicago", "country": "USA", "country_code": "US", "dates": "8–11 Apr 2027", "end": "2027-04-11" },
+    { "name": "miart", "city": "Milan", "country": "Italy", "country_code": "IT", "dates": "9–11 Apr 2027", "end": "2027-04-11" }
   ],
   "calls": [
+    {
+      "name": "Sony World Photography Awards 2027 (Single Image)",
+      "organizer": "World Photography Organisation",
+      "kind": "Competition",
+      "deadline": "2027-01-05",
+      "fee": "Free to enter",
+      "prize": "Cash prizes (top prize reported at 25,000)",
+      "open_to": "Photographers worldwide; up to three images per entry (Series category closes 12 Jan 2027).",
+      "url": "https://www.worldphoto.org/blogs/01-06-26/sony-world-photography-awards-2027-have-just-launched",
+      "country": "GB",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "RBA Open Call 2027",
+      "organizer": "Royal Society of British Artists (Mall Galleries, London)",
+      "kind": "Open call",
+      "deadline": "2027-01-08",
+      "fee": "See website",
+      "prize": "£15,000 in prizes and awards, including the £10,000 Huaicun Zhang Award",
+      "open_to": "Artists worldwide; painting, sculpture, printmaking and drawing, submitted online for the 2027 Annual Exhibition.",
+      "url": "https://www.mallgalleries.org.uk/open-calls/royal-society-british-artists",
+      "country": "GB",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "Ottakringer Kunstpreis 2027",
+      "organizer": "Bezirk Wien-Ottakring (Stadt Wien)",
+      "kind": "Prize",
+      "deadline": "2027-01-11",
+      "fee": "See website",
+      "prize": "3 main prizes of €2,500 each and 5 recognition prizes of €500 each",
+      "open_to": "Artists living or working in Vienna's 16th district (Ottakring); painting/drawing/printmaking, sculpture, installation, photography, film and performance; the work must address this year's theme.",
+      "url": "https://www.wien.gv.at/ottakring/kunstpreis-ausschreibung",
+      "country": "AT",
+      "international": false,
+      "countries": ["AT"]
+    },
+    {
+      "name": "Gottlieb Foundation Individual Support Grant",
+      "organizer": "Adolph and Esther Gottlieb Foundation",
+      "kind": "Grant",
+      "deadline": "2027-01-15",
+      "fee": "See website",
+      "prize": "Grant of $25,000",
+      "open_to": "Mature individual painters, sculptors and printmakers (not students or organisations); eligibility rules and financial-need criteria should be checked on the foundation's site.",
+      "url": "https://www2.fundsforngos.org/individuals/gottlieb-foundation-individual-support-grant-program/",
+      "country": "US",
+      "international": true,
+      "countries": []
+    },
     {
       "name": "RI Painters in Water Colours Open Call 2027",
       "organizer": "Royal Institute of Painters in Water Colours (Mall Galleries, London)",
@@ -104,7 +112,10 @@
       "fee": "See website",
       "prize": "",
       "open_to": "Artists working in watercolour; selected works are shown at Mall Galleries, London.",
-      "url": "https://www.artrabbit.com/artist-opportunities/2027/january/royal-institute-of-painters-in-water-colours-open-call-2027"
+      "url": "https://www.artrabbit.com/artist-opportunities/2027/january/royal-institute-of-painters-in-water-colours-open-call-2027",
+      "country": "GB",
+      "international": true,
+      "countries": []
     },
     {
       "name": "Royal Society of Portrait Painters Open Call",
@@ -113,8 +124,11 @@
       "deadline": "2027-02-02",
       "fee": "See website",
       "prize": "",
-      "open_to": "Portrait painters; check the organiser's page for eligibility.",
-      "url": "https://www.artrabbit.com/artist-opportunities/2027/february/the-royal-society-of-portrait-painters-open-call"
+      "open_to": "Portrait painters aged 18 and over, in the UK and internationally.",
+      "url": "https://www.artrabbit.com/artist-opportunities/2027/february/the-royal-society-of-portrait-painters-open-call",
+      "country": "GB",
+      "international": true,
+      "countries": []
     },
     {
       "name": "Jackson's Art Prize 2027",
@@ -124,7 +138,10 @@
       "fee": "£5 early bird until 10 Jan 2027, then £6.50",
       "prize": "First prize £6,000",
       "open_to": "International: amateur, emerging and established artists in painting, drawing, printmaking and other 2D media.",
-      "url": "https://jacksonsart.com/artprize/"
+      "url": "https://jacksonsart.com/artprize/",
+      "country": "GB",
+      "international": true,
+      "countries": []
     }
   ]
 }

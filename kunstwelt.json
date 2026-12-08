@@ -5,101 +5,46 @@
       "quelle": "The Art Newspaper",
       "datum_text": "vor 4 Tagen",
       "titel": "Art Basel Miami Beach beschließt ein Jahr der Markterholung",
-      "teaser": "Die Messe wird als Abschluss eines Jahres gewertet, in dem sich der Kunstmarkt erholt hat; zugleich setzt sie mit der Digitalkunst-Initiative Zero 10 auf Kunst und Technologie.",
+      "teaser": "Die Messe gilt als Abschluss eines Jahres, in dem der Kunstmarkt wieder Boden gutgemacht hat. Mit der Initiative Zero 10 setzt sie zudem auf Kunst und Technologie.",
       "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market"
     },
     {
       "quelle": "The National",
       "datum_text": "vor 4 Tagen",
-      "titel": "Sotheby's eröffnet Ausstellung zur ersten Auktion in Abu Dhabi",
-      "teaser": "Vor der Auktion „Breaking Ground“ am 10. Dezember zeigt Sotheby's Werke von Monet, Warhol und Künstlern der Region im Dialog miteinander.",
+      "titel": "Sotheby's zeigt Vorschau auf erste Auktion in Abu Dhabi",
+      "teaser": "Vor der Auktion am 10. Dezember stellt Sotheby's Werke von Monet, Warhol und Künstlern der Region nebeneinander aus.",
       "url": "https://thenationalnews.com/arts-culture/2026/12/04/inside-sothebys-abu-dhabi-exhibition-where-artworks-are-brought-into-conversation"
     },
     {
       "quelle": "The Art Newspaper",
       "datum_text": "vor 5 Tagen",
-      "titel": "Art Basel Miami Beach: Galerien aus Südflorida verkaufen gut",
-      "teaser": "Eine Rekordzahl von 12 Galerien aus Miami und Palm Beach ist dabei; schon in den VIP-Stunden wurden mehrere siebenstellige Verkäufe gemeldet.",
+      "titel": "Galerien aus Südflorida verkaufen gut auf der Art Basel Miami Beach",
+      "teaser": "Mit zwölf Galerien aus Miami und Palm Beach ist die Region so stark vertreten wie nie. Während der VIP-Tage wurden mehrere siebenstellige Verkäufe gemeldet.",
       "url": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"
     },
     {
-      "quelle": "visitBerlin",
-      "datum_text": "diese Woche",
-      "titel": "Berlin: „Dezember Collection“ mit kleinen Formaten junger Kunst",
-      "teaser": "Vom 1. bis 24. Dezember zeigt Junge Kunst Berlin Zeichnungen, Editionen, Drucke und kleinere Ölbilder – ein guter Einstieg für Sammler mit kleinem Budget.",
-      "url": "https://www.visitberlin.de/de/node/2296323"
+      "quelle": "The Art Newspaper",
+      "datum_text": "vor 6 Tagen",
+      "titel": "Nachruf auf die Bildhauerin Ursula von Rydingsvard",
+      "teaser": "Die Künstlerin, bekannt für monumentale Skulpturen aus Zedernholz, ist im Alter von 84 Jahren gestorben. Ein Rückblick würdigt die rohe Emotion ihrer Werke.",
+      "url": "https://www.theartnewspaper.com/2026/12/02/remembering-ursula-von-rydingsvard-sculptor-whose-monumental-wooden-works-carried-raw-emotion"
     },
     {
       "quelle": "The Art Newspaper",
       "datum_text": "vor 12 Tagen",
       "titel": "Hoor Al Qasimi kuratiert die Venedig-Biennale 2028",
-      "teaser": "Die Emirati-Kuratorin und Gründerin der Sharjah Art Foundation ist die erste Araberin an der Spitze der wichtigsten Kunstschau der Welt; sie läuft vom 8. April bis 26. November 2028.",
+      "teaser": "Die emiratische Kuratorin und Gründerin der Sharjah Art Foundation ist die erste Araberin an der Spitze der wichtigsten Kunstausstellung der Welt.",
       "url": "https://theartnewspaper.com/2026/11/26/emirati-curator-hoor-al-qasimi-to-lead-venice-biennale-in-2028"
-    },
-    {
-      "quelle": "The Art Newspaper",
-      "datum_text": "vor 3 Wochen",
-      "titel": "Van-Gogh-Gemälde erzielt Rekord nach NS-Raubkunst-Vorwürfen",
-      "teaser": "Ein Van Gogh wurde bei Sotheby's für rund 190 Millionen Dollar versteigert, nachdem Ansprüche aus der NS-Zeit geklärt wurden.",
-      "url": "https://www.theartnewspaper.com/2026/11/19/van-gogh-painting-sells-for-record-7778m-after-nazi-loot-claims"
     }
   ],
   "fairs": [
-    {
-      "name": "BRAFA",
-      "stadt": "Brüssel",
-      "land": "Belgien",
-      "zeitraum": "24.–31. Jan 2027",
-      "status": ""
-    },
-    {
-      "name": "Art Karlsruhe",
-      "stadt": "Karlsruhe",
-      "land": "Deutschland",
-      "zeitraum": "Feb 2027",
-      "status": ""
-    },
-    {
-      "name": "Frieze Los Angeles",
-      "stadt": "Los Angeles",
-      "land": "USA",
-      "zeitraum": "25.–28. Feb 2027",
-      "status": ""
-    },
-    {
-      "name": "ARCOmadrid",
-      "stadt": "Madrid",
-      "land": "Spanien",
-      "zeitraum": "3.–7. Mär 2027",
-      "status": ""
-    },
-    {
-      "name": "TEFAF Maastricht",
-      "stadt": "Maastricht",
-      "land": "Niederlande",
-      "zeitraum": "13.–18. Mär 2027",
-      "status": ""
-    },
-    {
-      "name": "Art Basel Hong Kong",
-      "stadt": "Hongkong",
-      "land": "China",
-      "zeitraum": "25.–27. Mär 2027",
-      "status": ""
-    },
-    {
-      "name": "Art Paris",
-      "stadt": "Paris",
-      "land": "Frankreich",
-      "zeitraum": "1.–4. Apr 2027",
-      "status": ""
-    },
-    {
-      "name": "Art Basel",
-      "stadt": "Basel",
-      "land": "Schweiz",
-      "zeitraum": "17.–20. Jun 2027",
-      "status": ""
-    }
+    { "name": "London Art Fair", "stadt": "London", "land": "Großbritannien", "zeitraum": "20.–24. Jan 2027", "status": "" },
+    { "name": "BRAFA", "stadt": "Brüssel", "land": "Belgien", "zeitraum": "24.–31. Jan 2027", "status": "" },
+    { "name": "artgenève", "stadt": "Genf", "land": "Schweiz", "zeitraum": "28.–31. Jan 2027", "status": "" },
+    { "name": "art Karlsruhe", "stadt": "Karlsruhe", "land": "Deutschland", "zeitraum": "18.–21. Feb 2027", "status": "" },
+    { "name": "Frieze Los Angeles", "stadt": "Los Angeles", "land": "USA", "zeitraum": "25.–28. Feb 2027", "status": "" },
+    { "name": "ARCOmadrid", "stadt": "Madrid", "land": "Spanien", "zeitraum": "3.–7. Mär 2027", "status": "" },
+    { "name": "TEFAF Maastricht", "stadt": "Maastricht", "land": "Niederlande", "zeitraum": "13.–18. Mär 2027", "status": "" },
+    { "name": "Art Basel Hong Kong", "stadt": "Hongkong", "land": "China", "zeitraum": "25.–27. Mär 2027", "status": "" }
   ]
 }
