@@ -1,0 +1,115 @@
+{
+  "updated": "2026-12-08",
+  "wettbewerbe": [
+    {
+      "name": "STRABAG Artaward International",
+      "veranstalter": "STRABAG Kunstforum",
+      "fuer_wen": "Malerei & Zeichnung · Künstler bis 40 Jahre aus Deutschland, Österreich und Slowenien",
+      "preis": "Geldpreise, Einzelausstellung in Wien & Atelierstipendium",
+      "frist": "Bewerbung jährlich, meist im Januar",
+      "ort": "Wien / international",
+      "teilnahme": "Bewerbung möglich",
+      "kategorie": "renommiert",
+      "url": "https://strabag-kunstforum.at/artaward"
+    },
+    {
+      "name": "gute aussichten – junge deutsche fotografie",
+      "veranstalter": "gute aussichten e.V.",
+      "fuer_wen": "Absolventen deutscher Fotografie-Studiengänge",
+      "preis": "Ausstellung (u.a. Haus der Photographie), Katalog & Preisgeld",
+      "frist": "Jährlicher Open Call, meist im Sommer",
+      "ort": "deutschlandweit",
+      "teilnahme": "Bewerbung möglich",
+      "kategorie": "offen",
+      "url": "https://www.guteaussichten.org"
+    },
+    {
+      "name": "Marianne-Werefkin-Preis",
+      "veranstalter": "Verein der Berliner Künstlerinnen 1867",
+      "fuer_wen": "Künstlerinnen aller Sparten der bildenden Kunst",
+      "preis": "Preisgeld & Ausstellung in Berlin",
+      "frist": "Ausschreibung alle zwei Jahre",
+      "ort": "Berlin",
+      "teilnahme": "Bewerbung möglich",
+      "kategorie": "offen",
+      "url": "https://www.vdbk1867.de"
+    },
+    {
+      "name": "Deutscher Künstlerbund – Ausschreibungen",
+      "veranstalter": "Deutscher Künstlerbund, Berlin",
+      "fuer_wen": "Professionelle bildende Künstler",
+      "preis": "Projektförderung, Ausstellungen & Stipendien",
+      "frist": "Laufende Open Calls, wechselnd",
+      "ort": "bundesweit",
+      "teilnahme": "Bewerbung möglich",
+      "kategorie": "offen",
+      "url": "https://www.kuenstlerbund.de"
+    },
+    {
+      "name": "BBK – Ausschreibungen & Stipendien",
+      "veranstalter": "Bundesverband Bildender Künstlerinnen und Künstler",
+      "fuer_wen": "Bildende Künstler – viele regionale Open Calls",
+      "preis": "Stipendien, Atelierförderung & Ausstellungen",
+      "frist": "Laufende Open Calls",
+      "ort": "bundesweit",
+      "teilnahme": "Bewerbung möglich",
+      "kategorie": "offen",
+      "url": "https://www.bbk-bundesverband.de"
+    },
+    {
+      "name": "Bundespreis für Kunststudierende",
+      "veranstalter": "Bundeskunsthalle Bonn & Bundesbildungsministerium",
+      "fuer_wen": "Studierende deutscher Kunsthochschulen (Vorschlag über die Hochschule)",
+      "preis": "30.000 € Preisgelder & Ausstellung in Bonn",
+      "frist": "Nominierung über die Kunsthochschulen",
+      "ort": "Bonn",
+      "teilnahme": "Über die Hochschule",
+      "kategorie": "renommiert",
+      "url": "https://www.bundeskunsthalle.de"
+    },
+    {
+      "name": "ars viva Preis für Bildende Kunst",
+      "veranstalter": "Kulturkreis der deutschen Wirtschaft",
+      "fuer_wen": "Junge Künstler unter 35, mit Lebensmittelpunkt in Deutschland",
+      "preis": "Ausstellungen, Katalog & Preisgeld",
+      "frist": "Auswahl durch Berufung (keine offene Bewerbung)",
+      "ort": "Deutschland",
+      "teilnahme": "Nominierung",
+      "kategorie": "renommiert",
+      "url": "https://arsviva.kulturkreis.eu"
+    },
+    {
+      "name": "Villa Romana-Preis",
+      "veranstalter": "Villa Romana e.V.",
+      "fuer_wen": "Künstler mit Lebensmittelpunkt in Deutschland",
+      "preis": "10-monatiges Stipendium in Florenz & Preisgeld",
+      "frist": "Auswahl meist durch Berufung",
+      "ort": "Florenz (Italien)",
+      "teilnahme": "Nominierung",
+      "kategorie": "renommiert",
+      "url": "https://www.villaromana.org"
+    },
+    {
+      "name": "Preis der Nationalgalerie",
+      "veranstalter": "Nationalgalerie · Staatliche Museen zu Berlin",
+      "fuer_wen": "Künstler unter 40, die in Deutschland leben und arbeiten",
+      "preis": "Große Ausstellung im Hamburger Bahnhof & Katalog",
+      "frist": "Nominierung durch eine Jury",
+      "ort": "Berlin",
+      "teilnahme": "Nominierung",
+      "kategorie": "renommiert",
+      "url": "https://www.smb.museum"
+    },
+    {
+      "name": "Käthe-Kollwitz-Preis",
+      "veranstalter": "Akademie der Künste, Berlin",
+      "fuer_wen": "Etablierte bildende Künstler",
+      "preis": "Preisgeld & Ausstellung in der Akademie der Künste",
+      "frist": "Auswahl durch die Akademie",
+      "ort": "Berlin",
+      "teilnahme": "Nominierung",
+      "kategorie": "renommiert",
+      "url": "https://www.adk.de"
+    }
+  ]
+}
