@@ -38,18 +38,110 @@
     }
   ],
   "fairs": [
-    { "name": "London Art Fair", "city": "London", "country": "United Kingdom", "country_code": "GB", "dates": "20–24 Jan 2027", "end": "2027-01-24" },
-    { "name": "BRAFA", "city": "Brussels", "country": "Belgium", "country_code": "BE", "dates": "24–31 Jan 2027", "end": "2027-01-31" },
-    { "name": "artgenève", "city": "Geneva", "country": "Switzerland", "country_code": "CH", "dates": "28–31 Jan 2027", "end": "2027-01-31" },
-    { "name": "Arte Fiera", "city": "Bologna", "country": "Italy", "country_code": "IT", "dates": "5–7 Feb 2027", "end": "2027-02-07" },
-    { "name": "art Karlsruhe", "city": "Karlsruhe", "country": "Germany", "country_code": "DE", "dates": "18–21 Feb 2027", "end": "2027-02-21" },
-    { "name": "Frieze Los Angeles", "city": "Los Angeles", "country": "USA", "country_code": "US", "dates": "25–28 Feb 2027", "end": "2027-02-28" },
-    { "name": "ARCOmadrid", "city": "Madrid", "country": "Spain", "country_code": "ES", "dates": "3–7 Mar 2027", "end": "2027-03-07" },
-    { "name": "TEFAF Maastricht", "city": "Maastricht", "country": "Netherlands", "country_code": "NL", "dates": "13–18 Mar 2027", "end": "2027-03-18" },
-    { "name": "Art Basel Hong Kong", "city": "Hong Kong", "country": "China", "country_code": "HK", "dates": "25–27 Mar 2027", "end": "2027-03-27" },
-    { "name": "Art Paris", "city": "Paris", "country": "France", "country_code": "FR", "dates": "1–4 Apr 2027", "end": "2027-04-04" },
-    { "name": "EXPO CHICAGO", "city": "Chicago", "country": "USA", "country_code": "US", "dates": "8–11 Apr 2027", "end": "2027-04-11" },
-    { "name": "miart", "city": "Milan", "country": "Italy", "country_code": "IT", "dates": "9–11 Apr 2027", "end": "2027-04-11" }
+    {
+      "name": "London Art Fair",
+      "city": "London",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "dates": "20–24 Jan 2027",
+      "end": "2027-01-24"
+    },
+    {
+      "name": "BRAFA",
+      "city": "Brussels",
+      "country": "Belgium",
+      "country_code": "BE",
+      "dates": "24–31 Jan 2027",
+      "end": "2027-01-31"
+    },
+    {
+      "name": "artgenève",
+      "city": "Geneva",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "dates": "28–31 Jan 2027",
+      "end": "2027-01-31"
+    },
+    {
+      "name": "Arte Fiera",
+      "city": "Bologna",
+      "country": "Italy",
+      "country_code": "IT",
+      "dates": "5–7 Feb 2027",
+      "end": "2027-02-07"
+    },
+    {
+      "name": "art Karlsruhe",
+      "city": "Karlsruhe",
+      "country": "Germany",
+      "country_code": "DE",
+      "dates": "18–21 Feb 2027",
+      "end": "2027-02-21"
+    },
+    {
+      "name": "Frieze Los Angeles",
+      "city": "Los Angeles",
+      "country": "USA",
+      "country_code": "US",
+      "dates": "25–28 Feb 2027",
+      "end": "2027-02-28"
+    },
+    {
+      "name": "ARCOmadrid",
+      "city": "Madrid",
+      "country": "Spain",
+      "country_code": "ES",
+      "dates": "3–7 Mar 2027",
+      "end": "2027-03-07"
+    },
+    {
+      "name": "TEFAF Maastricht",
+      "city": "Maastricht",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "dates": "13–18 Mar 2027",
+      "end": "2027-03-18"
+    },
+    {
+      "name": "Art Basel Hong Kong",
+      "city": "Hong Kong",
+      "country": "China",
+      "country_code": "HK",
+      "dates": "25–27 Mar 2027",
+      "end": "2027-03-27"
+    },
+    {
+      "name": "Art Paris",
+      "city": "Paris",
+      "country": "France",
+      "country_code": "FR",
+      "dates": "1–4 Apr 2027",
+      "end": "2027-04-04"
+    },
+    {
+      "name": "EXPO CHICAGO",
+      "city": "Chicago",
+      "country": "USA",
+      "country_code": "US",
+      "dates": "8–11 Apr 2027",
+      "end": "2027-04-11"
+    },
+    {
+      "name": "miart",
+      "city": "Milan",
+      "country": "Italy",
+      "country_code": "IT",
+      "dates": "9–11 Apr 2027",
+      "end": "2027-04-11"
+    },
+    {
+      "name": "Art Basel",
+      "city": "Basel",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "dates": "17–20 Jun 2027",
+      "end": "2027-06-20"
+    }
   ],
   "calls": [
     {
@@ -89,7 +181,39 @@
       "url": "https://www.wien.gv.at/ottakring/kunstpreis-ausschreibung",
       "country": "AT",
       "international": false,
-      "countries": ["AT"]
+      "countries": [
+        "AT"
+      ]
+    },
+    {
+      "name": "2027 Cultural Council for Palm Beach County Biennial",
+      "organizer": "Cultural Council for Palm Beach County",
+      "kind": "Open call",
+      "deadline": "2027-01-11",
+      "fee": "See website",
+      "prize": "Three prizes chosen by the guest juror",
+      "open_to": "Visual artists residing in Palm Beach County, Florida; up to three images of up to three artworks.",
+      "url": "https://www.artworkarchive.com/call-for-entry/biennial-2027-2027",
+      "country": "US",
+      "international": false,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Förderpreise 2027 Kanton Solothurn",
+      "organizer": "Amt für Kultur und Sport, Kanton Solothurn",
+      "kind": "Prize",
+      "deadline": "2027-01-11",
+      "fee": "See website",
+      "prize": "CHF 15,000 per Förderpreis (three for visual arts and architecture in the 2026 round)",
+      "open_to": "Young artists in all disciplines incl. visual arts, living in or closely connected to the canton of Solothurn.",
+      "url": "https://so.ch/verwaltung/staatskanzlei/medien/medienmitteilung/news/foerderpreise-2027-und-atelierstipendien-paris-2028-ausgeschrieben",
+      "country": "CH",
+      "international": false,
+      "countries": [
+        "CH"
+      ]
     },
     {
       "name": "Gottlieb Foundation Individual Support Grant",
@@ -100,6 +224,19 @@
       "prize": "Grant of $25,000",
       "open_to": "Mature individual painters, sculptors and printmakers (not students or organisations); eligibility rules and financial-need criteria should be checked on the foundation's site.",
       "url": "https://www2.fundsforngos.org/individuals/gottlieb-foundation-individual-support-grant-program/",
+      "country": "US",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "Luminarts Fellowship in Visual Arts",
+      "organizer": "Luminarts Cultural Foundation",
+      "kind": "Grant",
+      "deadline": "2027-01-15",
+      "fee": "See website",
+      "prize": "Unrestricted $10,000 fellowship",
+      "open_to": "Visual artists in drawing, painting, photography, printmaking, mixed media, sculpture and video; check the foundation's current eligibility rules.",
+      "url": "https://luminarts.org/home/artistprograms/",
       "country": "US",
       "international": true,
       "countries": []
