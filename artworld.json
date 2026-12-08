@@ -1,0 +1,130 @@
+{
+  "updated": "2026-12-08",
+  "news": [
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-12-04",
+      "title": "Art Basel Miami Beach closes out a year of market recovery",
+      "teaser": "The fair is framed as the end of a year in which the art market regained ground, and it also leans into art and technology through its Zero 10 digital initiative.",
+      "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market"
+    },
+    {
+      "source": "The National",
+      "date": "2026-12-04",
+      "title": "Sotheby's opens preview show for its first Abu Dhabi sale",
+      "teaser": "Ahead of the 10 December auction, Sotheby's displays works by Monet, Warhol and regional artists side by side.",
+      "url": "https://thenationalnews.com/arts-culture/2026/12/04/inside-sothebys-abu-dhabi-exhibition-where-artworks-are-brought-into-conversation"
+    },
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-12-03",
+      "title": "South Florida galleries sell well at Art Basel Miami Beach",
+      "teaser": "A record number of 12 galleries from Miami and Palm Beach took part, with several seven-figure sales reported during the VIP hours.",
+      "url": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"
+    },
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-11-26",
+      "title": "Hoor Al Qasimi to curate the 2028 Venice Biennale",
+      "teaser": "The Emirati curator and Sharjah Art Foundation founder becomes the first Arab to lead the world's major art exhibition, running 8 April to 26 November 2028.",
+      "url": "https://theartnewspaper.com/2026/11/26/emirati-curator-hoor-al-qasimi-to-lead-venice-biennale-in-2028"
+    },
+    {
+      "source": "The Art Newspaper",
+      "date": "2026-11-19",
+      "title": "Van Gogh painting sets record after Nazi-loot claims settled",
+      "teaser": "A Van Gogh sold at Sotheby's for roughly $190 million once claims dating from the Nazi era were resolved.",
+      "url": "https://www.theartnewspaper.com/2026/11/19/van-gogh-painting-sells-for-record-7778m-after-nazi-loot-claims"
+    }
+  ],
+  "fairs": [
+    {
+      "name": "BRAFA",
+      "city": "Brussels",
+      "country": "Belgium",
+      "dates": "24–31 Jan 2027",
+      "end": "2027-01-31"
+    },
+    {
+      "name": "Art Karlsruhe",
+      "city": "Karlsruhe",
+      "country": "Germany",
+      "dates": "Feb 2027",
+      "end": "2027-02-28"
+    },
+    {
+      "name": "Frieze Los Angeles",
+      "city": "Los Angeles",
+      "country": "USA",
+      "dates": "25–28 Feb 2027",
+      "end": "2027-02-28"
+    },
+    {
+      "name": "ARCOmadrid",
+      "city": "Madrid",
+      "country": "Spain",
+      "dates": "3–7 Mar 2027",
+      "end": "2027-03-07"
+    },
+    {
+      "name": "TEFAF Maastricht",
+      "city": "Maastricht",
+      "country": "Netherlands",
+      "dates": "13–18 Mar 2027",
+      "end": "2027-03-18"
+    },
+    {
+      "name": "Art Basel Hong Kong",
+      "city": "Hong Kong",
+      "country": "China",
+      "dates": "25–27 Mar 2027",
+      "end": "2027-03-27"
+    },
+    {
+      "name": "Art Paris",
+      "city": "Paris",
+      "country": "France",
+      "dates": "1–4 Apr 2027",
+      "end": "2027-04-04"
+    },
+    {
+      "name": "Art Basel",
+      "city": "Basel",
+      "country": "Switzerland",
+      "dates": "17–20 Jun 2027",
+      "end": "2027-06-20"
+    }
+  ],
+  "calls": [
+    {
+      "name": "RI Painters in Water Colours Open Call 2027",
+      "organizer": "Royal Institute of Painters in Water Colours (Mall Galleries, London)",
+      "kind": "Open call",
+      "deadline": "2027-01-22",
+      "fee": "See website",
+      "prize": "",
+      "open_to": "Artists working in watercolour; selected works are shown at Mall Galleries, London.",
+      "url": "https://www.artrabbit.com/artist-opportunities/2027/january/royal-institute-of-painters-in-water-colours-open-call-2027"
+    },
+    {
+      "name": "Royal Society of Portrait Painters Open Call",
+      "organizer": "Royal Society of Portrait Painters",
+      "kind": "Open call",
+      "deadline": "2027-02-02",
+      "fee": "See website",
+      "prize": "",
+      "open_to": "Portrait painters; check the organiser's page for eligibility.",
+      "url": "https://www.artrabbit.com/artist-opportunities/2027/february/the-royal-society-of-portrait-painters-open-call"
+    },
+    {
+      "name": "Jackson's Art Prize 2027",
+      "organizer": "Jackson's Art",
+      "kind": "Prize",
+      "deadline": "2027-02-10",
+      "fee": "£5 early bird until 10 Jan 2027, then £6.50",
+      "prize": "First prize £6,000",
+      "open_to": "International: amateur, emerging and established artists in painting, drawing, printmaking and other 2D media.",
+      "url": "https://jacksonsart.com/artprize/"
+    }
+  ]
+}
