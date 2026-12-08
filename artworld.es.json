@@ -133,6 +133,14 @@
       "country_code": "IT",
       "dates": "9–11 abr 2027",
       "end": "2027-04-11"
+    },
+    {
+      "name": "Art Basel",
+      "city": "Basilea",
+      "country": "Suiza",
+      "country_code": "CH",
+      "dates": "17–20 jun 2027",
+      "end": "2027-06-20"
     }
   ],
   "calls": [
@@ -178,6 +186,36 @@
       ]
     },
     {
+      "name": "2027 Cultural Council for Palm Beach County Biennial",
+      "organizer": "Cultural Council for Palm Beach County",
+      "kind": "Convocatoria",
+      "deadline": "2027-01-11",
+      "fee": "Ver sitio web",
+      "prize": "Tres premios elegidos por el comisario invitado",
+      "open_to": "Artistas visuales residentes en el condado de Palm Beach, Florida; hasta tres imágenes de un máximo de tres obras.",
+      "url": "https://www.artworkarchive.com/call-for-entry/biennial-2027-2027",
+      "country": "US",
+      "international": false,
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Förderpreise 2027 Kanton Solothurn",
+      "organizer": "Amt für Kultur und Sport, Kanton Solothurn",
+      "kind": "Premio",
+      "deadline": "2027-01-11",
+      "fee": "Ver sitio web",
+      "prize": "15.000 CHF por cada Förderpreis (tres para artes visuales y arquitectura en la edición de 2026)",
+      "open_to": "Jóvenes artistas de todas las disciplinas, incluidas las artes visuales, que vivan en el cantón de Soleura o tengan un vínculo estrecho con él.",
+      "url": "https://so.ch/verwaltung/staatskanzlei/medien/medienmitteilung/news/foerderpreise-2027-und-atelierstipendien-paris-2028-ausgeschrieben",
+      "country": "CH",
+      "international": false,
+      "countries": [
+        "CH"
+      ]
+    },
+    {
       "name": "Gottlieb Foundation Individual Support Grant",
       "organizer": "Adolph and Esther Gottlieb Foundation",
       "kind": "Beca",
@@ -186,6 +224,19 @@
       "prize": "Beca de 25.000 $",
       "open_to": "Pintores, escultores y grabadores individuales con trayectoria (no estudiantes ni organizaciones); conviene consultar en la web de la fundación los requisitos de elegibilidad y los criterios de necesidad económica.",
       "url": "https://www2.fundsforngos.org/individuals/gottlieb-foundation-individual-support-grant-program/",
+      "country": "US",
+      "international": true,
+      "countries": []
+    },
+    {
+      "name": "Luminarts Fellowship in Visual Arts",
+      "organizer": "Luminarts Cultural Foundation",
+      "kind": "Beca",
+      "deadline": "2027-01-15",
+      "fee": "Ver sitio web",
+      "prize": "Beca de 10.000 $ de libre uso",
+      "open_to": "Artistas visuales de dibujo, pintura, fotografía, grabado, técnica mixta, escultura y vídeo; consulta las condiciones actuales de la fundación.",
+      "url": "https://luminarts.org/home/artistprograms/",
       "country": "US",
       "international": true,
       "countries": []
